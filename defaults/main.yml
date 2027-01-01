@@ -1,6 +1,6 @@
 ---
 # defaults file for conjurcli
-conjurcli_ver: 8.0.19
+conjurcli_ver: 9.4.0
 conjurcli_parent_install_dir: /usr/local
 conjurcli_arch_map:
   aarch64: arm64
@@ -27,3 +27,291 @@ conjurcli_checksums:
     windows_amd64: sha256:eaa7f032eccb695405edfd83f2f92a6257fca41b16bc6befa496c43ae93a63a9
     # https://github.com/cyberark/conjur-cli-go/releases/download/v8.0.19/conjur-cli-go_8.0.19_windows_arm64.zip
     windows_arm64: sha256:629b493c6155eccbb8bc43794f43597c6e43227316867977f3e9facad37a3068
+  '8.1.0':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.0/conjur-cli-go_8.1.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:f45144289663f82ed997bbff90aa35269bc6e08e25df5f271d2d6f946b65832e
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.0/conjur-cli-go_8.1.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:77192916e0c12adce5a7ace263e943dfda149c47df603b033240ba8ecd2779f9
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.0/conjur-cli-go_8.1.0_linux_386.tar.gz
+    linux_386: sha256:ef06340a27dfc2f4c5dcfb2a0269e0156c0e86b394803a7adf4a979c9e2e8e49
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.0/conjur-cli-go_8.1.0_linux_amd64.tar.gz
+    linux_amd64: sha256:29eab2604e84c23c95e4f0da1733dd21741aa44b43cb6c674587e4937a6c52d6
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.0/conjur-cli-go_8.1.0_linux_arm64.tar.gz
+    linux_arm64: sha256:cc2bab75cf4b1434a96d309e4ae55e1881991dd7d429492611fcc16b888310a6
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.0/conjur-cli-go_8.1.0_windows_386.zip
+    windows_386: sha256:82fba24558071a19e3096617ce1b8d8e3f1ef54b795f9d2783683a9516dc2223
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.0/conjur-cli-go_8.1.0_windows_amd64.zip
+    windows_amd64: sha256:a102d0511740902073b8d03914d13bef6de550f3857e7d855e2d302bf0f0c733
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.0/conjur-cli-go_8.1.0_windows_arm64.zip
+    windows_arm64: sha256:de307371faa0d0e65829923f2242a59cf359a0aac8308d039bf4b67e7214b981
+  '8.1.1':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.1/conjur-cli-go_8.1.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:798b834e9f6e4afd5f648c95e9aa516288787f74dbb5c3b04cbd4da06de6eea2
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.1/conjur-cli-go_8.1.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:ea99d41c36ced88b13f7a87f22dfe821991f1f149e5203d56966b573247fb185
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.1/conjur-cli-go_8.1.1_linux_386.tar.gz
+    linux_386: sha256:0a75459212f22df49ed0e1898581cc2a2e3768b3bb21ce1b2ccfe1c80eb70c20
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.1/conjur-cli-go_8.1.1_linux_amd64.tar.gz
+    linux_amd64: sha256:7857f95806e53abd5ca78b86e95a773fb489463631339d81b96e8150e1006917
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.1/conjur-cli-go_8.1.1_linux_arm64.tar.gz
+    linux_arm64: sha256:660bb055eb121b487a541a6cfb2a892c87dbe9b5e9fb1edd1f27b8a09a3be055
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.1/conjur-cli-go_8.1.1_windows_386.zip
+    windows_386: sha256:91c4e6b1a7e2ce389247a5d242b7963ca47c43b2006a1cf369477ce905ea1de0
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.1/conjur-cli-go_8.1.1_windows_amd64.zip
+    windows_amd64: sha256:ad67e6d387322b88d6a099e613d853f29933b97e4dc45a7357dbcc922d52775a
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.1/conjur-cli-go_8.1.1_windows_arm64.zip
+    windows_arm64: sha256:e66a3edc23c478b2c3109c7b17f0004dfc7f37712dc7a93fab98381b2bfc3988
+  '8.1.2':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.2/conjur-cli-go_8.1.2_darwin_amd64.tar.gz
+    darwin_amd64: sha256:9f59737f7d9a2a7324419fa1ff4e674f7c3fbf53740b8388703aa535553c4679
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.2/conjur-cli-go_8.1.2_darwin_arm64.tar.gz
+    darwin_arm64: sha256:094c59da470c67070023ccbced86fd9d269eee2c8dd817735fb979e2c6f8ae9e
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.2/conjur-cli-go_8.1.2_linux_386.tar.gz
+    linux_386: sha256:48ca732ca96c5d125e82f895a9f6d79f15bad8bfc6fa4acc78da51a3b5b52ffd
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.2/conjur-cli-go_8.1.2_linux_amd64.tar.gz
+    linux_amd64: sha256:bf3340aaa205937f6addff670be49e21d2c1a94ce1dcbd7fa86956969986fb71
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.2/conjur-cli-go_8.1.2_linux_arm64.tar.gz
+    linux_arm64: sha256:5a4c7b03fefee118015812cf1dc414e33fc05f149fb4f6bf19c88ee76d51bb6a
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.2/conjur-cli-go_8.1.2_windows_386.zip
+    windows_386: sha256:f60e921b627398e4a571a4ac151ba5b3406b01d98508881e91e10e8a00a92d8d
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.2/conjur-cli-go_8.1.2_windows_amd64.zip
+    windows_amd64: sha256:ea9e965fafcb07dc331526f64fe4e51c24749b8d794ae3a8ee6247fa00875eb6
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.2/conjur-cli-go_8.1.2_windows_arm64.zip
+    windows_arm64: sha256:21bcc641d984278c3c25d690fb907394e5876d07c9f863963fe7a6ccced2f787
+  '8.1.3':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.3/conjur-cli_8.1.3_darwin_amd64.tar.gz
+    darwin_amd64: sha256:4e1de5a5dc8bec450d1f425c3844560176b6bbbcdc5f90ec762d5877895c8b78
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.3/conjur-cli_8.1.3_darwin_arm64.tar.gz
+    darwin_arm64: sha256:3835c2406ae1d8e014b91b5ab6bb5ac40e1e02ac656760f028a95d3545380a6c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.3/conjur-cli_8.1.3_linux_386.tar.gz
+    linux_386: sha256:1940c28f3d295f3c6310ee6e1213574604464020808d290b3b9cb1fba7627d4c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.3/conjur-cli_8.1.3_linux_amd64.tar.gz
+    linux_amd64: sha256:905dccdf240a628797c68e69fc52e4fedb73923b9e5f95920e102081a94faf08
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.3/conjur-cli_8.1.3_linux_arm64.tar.gz
+    linux_arm64: sha256:e980621163641bcec09ed7f34996c7fe67f44a79c390ca6cfb91fa174f107af2
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.3/conjur-cli_8.1.3_windows_386.zip
+    windows_386: sha256:5434a64ce6decfe2431a4b3a2ce3fe66bd24a15cd826a7d0dfe3cf749452d52d
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.3/conjur-cli_8.1.3_windows_amd64.zip
+    windows_amd64: sha256:1fc3e890e76ba4f8659c02f16bb68be0036dcf85124cb91528880245ce5deff5
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v8.1.3/conjur-cli_8.1.3_windows_arm64.zip
+    windows_arm64: sha256:882850df79c25992476b8a41f55406bedd137b5cbb02315147afa6e1af12d355
+  '9.0.0':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.0.0/conjur-cli_9.0.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:db2f731a796eada987d32a73cfb0ea65716ae2f550a83bf5f4025af973d1835f
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.0.0/conjur-cli_9.0.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:aa9b28ea695746db6597e4ce80f02614196dc7d8825df44e3fce687c728fb60c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.0.0/conjur-cli_9.0.0_linux_386.tar.gz
+    linux_386: sha256:b67815a60f857195707b46363136bbe7d0ab0f6c252396c836b5f271a342e282
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.0.0/conjur-cli_9.0.0_linux_amd64.tar.gz
+    linux_amd64: sha256:defb85b3d18c373bf5557ca9d4c22c55f62bfe7df54d921cc7307ea1d3c0f98f
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.0.0/conjur-cli_9.0.0_linux_arm64.tar.gz
+    linux_arm64: sha256:f5720d0b01e63b6b9b0a15c9092cb2edf18b95202a5f5120f02af7548a7b6a2f
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.0.0/conjur-cli_9.0.0_windows_386.zip
+    windows_386: sha256:4cce98415173910dfb505fab025e53fa1b2b98a5e2c1ed773bfed603a402cf88
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.0.0/conjur-cli_9.0.0_windows_amd64.zip
+    windows_amd64: sha256:176f4a7b00ca7a572829ee45d8350dbfcb6c0dfa59303bcd8c7380b6dace82ab
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.0.0/conjur-cli_9.0.0_windows_arm64.zip
+    windows_arm64: sha256:0cfba63287107818d4eea5101b0460c688cd54fbcf5a0e407843419429039b27
+  '9.1.0':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.0/conjur-cli_9.1.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:9506afd67599c94ef7ee84e3a6290d3f5d40c3a851978430f9c4f5749ba72c69
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.0/conjur-cli_9.1.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:fc55c79905f2071dd762519b97820cf2992a46bbb574a4336cdc3156d54a9089
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.0/conjur-cli_9.1.0_linux_386.tar.gz
+    linux_386: sha256:fa34cfbfa2f9f00e8b1507df957f6f7255d7a8b52624244a23dd1eda2ee4b612
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.0/conjur-cli_9.1.0_linux_amd64.tar.gz
+    linux_amd64: sha256:f8afff44bc6d407359ed3586bd2f6e56f4b8b6c4a70bd025e6fd2ea78403c902
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.0/conjur-cli_9.1.0_linux_arm64.tar.gz
+    linux_arm64: sha256:e7ca40974bfadcb2d4d66df852bc0c1dd86064162ff3a9df444259590270aa7c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.0/conjur-cli_9.1.0_windows_386.zip
+    windows_386: sha256:0779f58b6cec403ae991e36f21d083f57e3c98b91acf3aab2b85c16aa54c22e4
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.0/conjur-cli_9.1.0_windows_amd64.zip
+    windows_amd64: sha256:cfb56ffcdde9a53fecfea953fa98dff736e2418be0d71eb4fee15c66b6a9f9c4
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.0/conjur-cli_9.1.0_windows_arm64.zip
+    windows_arm64: sha256:0b3642d9a91f98e36c690adc2fad565e6339623e9b0518ed695d104887701cbf
+  '9.1.1':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.1/conjur-cli_9.1.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:2055044f50bf7111a090536c412cbe4272ac89453eb8b31d0eacdf41d3cb5f8d
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.1/conjur-cli_9.1.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:535105c23aa95512413f61055f4bdd98d828c5207b1e66359d85a98e365433c5
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.1/conjur-cli_9.1.1_linux_386.tar.gz
+    linux_386: sha256:7a544cc4e0d21de02cae68077842c0a9c5d0f32617ca29089864c985c714da87
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.1/conjur-cli_9.1.1_linux_amd64.tar.gz
+    linux_amd64: sha256:8ad06554d42d3337ee15de91290dafe81ee72316fa3025fee5a9e7eefe137901
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.1/conjur-cli_9.1.1_linux_arm64.tar.gz
+    linux_arm64: sha256:0cfc433463759a97405cd6447e9ad84caf944010373ecba3ccbaf2f05be9a276
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.1/conjur-cli_9.1.1_windows_386.zip
+    windows_386: sha256:e4b34bad70ef0d8e1d151d6e7a5fc981b7928a0709653d539c91bec3fd0c354c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.1/conjur-cli_9.1.1_windows_amd64.zip
+    windows_amd64: sha256:66836cba9b92929ed2b019a333339c9464beb8243534ef71f30d7c7c19d90cc6
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.1/conjur-cli_9.1.1_windows_arm64.zip
+    windows_arm64: sha256:9db3ec14148febf9243d591940b0e6f611ff929f45bcdd93c288898bed42785b
+  '9.1.2':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.2/conjur-cli_9.1.2_darwin_amd64.tar.gz
+    darwin_amd64: sha256:b57e5d0e449d411880c06dc76c0f6ef9b121601717ebd69760fb68b444bef212
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.2/conjur-cli_9.1.2_darwin_arm64.tar.gz
+    darwin_arm64: sha256:b34814cb38cf9859e9e36ac3b23764402470019e120598e8152b551c07044038
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.2/conjur-cli_9.1.2_linux_386.tar.gz
+    linux_386: sha256:1667344dfe771d42f566e4c9daf3c66bdee5bb2c1242eb76287344a4373efb99
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.2/conjur-cli_9.1.2_linux_amd64.tar.gz
+    linux_amd64: sha256:faf61f1d6a072b19c66ad2790ff30e1eb80bf70841927b3a45980a7c1bf712ec
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.2/conjur-cli_9.1.2_linux_arm64.tar.gz
+    linux_arm64: sha256:aeeb1803eabfdfc892ea6df6fbeef2661c74dc0234f9034aad3e61b8a7b6c09c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.2/conjur-cli_9.1.2_windows_386.zip
+    windows_386: sha256:e71f637a6e39912bdf220a2e4fa63d852b9558f648d32794561069fd87cb627a
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.2/conjur-cli_9.1.2_windows_amd64.zip
+    windows_amd64: sha256:b7580424ed109e711332ef4533cd249ebd62026a4a334b2dfe75513c5ce7b15a
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.2/conjur-cli_9.1.2_windows_arm64.zip
+    windows_arm64: sha256:7c96d97f9a57cc894d4580fba81491e2a2e8ac04de9772f0554e02f8004f7d45
+  '9.1.3':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.3/conjur-cli_9.1.3_darwin_amd64.tar.gz
+    darwin_amd64: sha256:99c676e4f7b16919d87d83bb1e25ccf8d8ffe02d5258a6dd113c11a769feaacb
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.3/conjur-cli_9.1.3_darwin_arm64.tar.gz
+    darwin_arm64: sha256:190aef8280b66e4d7c0ff74d3f9ea9b563a9c7eab5117866f75998bfe6fef46a
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.3/conjur-cli_9.1.3_linux_386.tar.gz
+    linux_386: sha256:b8f4669402e7a4b0fc9147827c35ddd15b6aef105622ec24889391297d4dfad2
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.3/conjur-cli_9.1.3_linux_amd64.tar.gz
+    linux_amd64: sha256:48d27c479b85f8b7f71fe5fd0061b7931c3bb46191f7ca44e3360090b24d6a08
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.3/conjur-cli_9.1.3_linux_arm64.tar.gz
+    linux_arm64: sha256:7605a3b233866e2c991144809e029a4b165e799946094ed8f22200b60e13d890
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.3/conjur-cli_9.1.3_windows_386.zip
+    windows_386: sha256:ce6cd071131f40f4520739438feed74347cf44951f2c65cea56456d1d8843f3b
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.3/conjur-cli_9.1.3_windows_amd64.zip
+    windows_amd64: sha256:e4db87e1c28023f2a71e8161b72d8421dde53d8115a45d647ba26258e2aaf272
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.1.3/conjur-cli_9.1.3_windows_arm64.zip
+    windows_arm64: sha256:bb24e1482189d1df1354496dcc119db2b5ed20e083df5b567f43a9908caf803b
+  '9.2.0':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.0/conjur-cli_9.2.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:2ca00ce20c46bbad8cd730b48b1584eb8d6383a9fe188b8b93c90695f46bd153
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.0/conjur-cli_9.2.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:54ad5332bd930f6c16d2b433809bac17f1b7146deb670715fc02566eea2bfa91
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.0/conjur-cli_9.2.0_linux_386.tar.gz
+    linux_386: sha256:107208bbdd950cd638f8cf2ecae41405bfef7aaad9d07ed03f9e9e429ee3ca94
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.0/conjur-cli_9.2.0_linux_amd64.tar.gz
+    linux_amd64: sha256:512dcc38a89e504d55bee3790ad9498426099ff5f7ffdd83b339572d288631b3
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.0/conjur-cli_9.2.0_linux_arm64.tar.gz
+    linux_arm64: sha256:855b3761482eb0d5074a3682d07ec03efc57e160c353fbf2729026bf59b26117
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.0/conjur-cli_9.2.0_windows_386.zip
+    windows_386: sha256:3818751e0b0fa2342ce6cfbc14636166f723180a3e5b594f5cabb6226caa4319
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.0/conjur-cli_9.2.0_windows_amd64.zip
+    windows_amd64: sha256:a1caf12e2c06bdd9cfa0afc74bc21eaa5e4017d529d90d7e25fbc70c54bbad23
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.0/conjur-cli_9.2.0_windows_arm64.zip
+    windows_arm64: sha256:88c9c3a33cb472d29b59353950bf1d34cac679676a71505d19eba93e4740a7c2
+  '9.2.1':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.1/conjur-cli_9.2.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:57dcdde8a0a9f14ce34278f2e7b65cba05454303873a8aee43e7eb3c7cabf30e
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.1/conjur-cli_9.2.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:871518e4ac2449696100f477cda9f0719196878a4f4e5c26e6ed51d9726ef70c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.1/conjur-cli_9.2.1_linux_386.tar.gz
+    linux_386: sha256:63e77aeee5f919ca90e7f76ab56028caa5465f8131f69008bb6028082e3fdbcc
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.1/conjur-cli_9.2.1_linux_amd64.tar.gz
+    linux_amd64: sha256:b2353f8b79f632c96482ab7bd750200c22e8dedfbc0b256d928ebcaacda4acf7
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.1/conjur-cli_9.2.1_linux_arm64.tar.gz
+    linux_arm64: sha256:7b3c8b095e692559ce92eb1d0651c4152c6626128b836d90024221137845dbc7
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.1/conjur-cli_9.2.1_windows_386.zip
+    windows_386: sha256:dd61be539c92cacd5ad974ecd36a2603fa27fbc5b4857d92cdd68c1302caa12c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.1/conjur-cli_9.2.1_windows_amd64.zip
+    windows_amd64: sha256:ab02d7ef7d9c04108187efe6a2c5f0363f6916c98c4b623d928e778a71c43ae2
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.1/conjur-cli_9.2.1_windows_arm64.zip
+    windows_arm64: sha256:5b9f48d37bdf9f0e96b639ed53c6addddde2f6c2511326940736232d52a9272f
+  '9.2.2':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.2/conjur-cli_9.2.2_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ca1c002db63d8dcb9b7dfc406deb9ceec6dd76a4c81501a5306378aaa0f18118
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.2/conjur-cli_9.2.2_darwin_arm64.tar.gz
+    darwin_arm64: sha256:60ddfcf623bf3f1c3ec6db6012f622847b4c647defa258961bbd80c02503a45c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.2/conjur-cli_9.2.2_linux_386.tar.gz
+    linux_386: sha256:8e515266034d0aae27e80debdcd8658c0a565ff43092ea6c574730027287903c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.2/conjur-cli_9.2.2_linux_amd64.tar.gz
+    linux_amd64: sha256:cd5307095789dd8dd3dc9b8c1a062846baa2e6cf7536f6a49d69db752e98f21c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.2/conjur-cli_9.2.2_linux_arm64.tar.gz
+    linux_arm64: sha256:671f9b7a7eee850bfd7942753fbf08791957ed7f2e68b7c2b429decc7990dbc4
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.2/conjur-cli_9.2.2_windows_386.zip
+    windows_386: sha256:9882df00db476ca018ac4ed4a4385d498f0047deaec17264f69b7f1f2e79be33
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.2/conjur-cli_9.2.2_windows_amd64.zip
+    windows_amd64: sha256:c86cbfd51de3ecb0a8597ef1cd8800c1cb4b834a97520ee3670dcc534cf6169e
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.2/conjur-cli_9.2.2_windows_arm64.zip
+    windows_arm64: sha256:dde66bbcdade8979d8c808b54968069febae260590725737d339b31a66a92f36
+  '9.2.3':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.3/conjur-cli_9.2.3_darwin_amd64.tar.gz
+    darwin_amd64: sha256:51fe9b60a6361256df805c1cfccf14e8e1d43c8a88b4528ea0c082e2462af68a
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.3/conjur-cli_9.2.3_darwin_arm64.tar.gz
+    darwin_arm64: sha256:81cc617ec71897448b72ba16b8a86c52236dbd34fe5fa72711c8092fa454c41d
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.3/conjur-cli_9.2.3_linux_386.tar.gz
+    linux_386: sha256:1124360ebed609e6f6146e90e5746a9cef2b873fac0856ff181c9fdd4929616b
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.3/conjur-cli_9.2.3_linux_amd64.tar.gz
+    linux_amd64: sha256:3295cc78e6a3fffc8444547137691c21c4df9f4c9a7afbe9beab8da0863e3d98
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.3/conjur-cli_9.2.3_linux_arm64.tar.gz
+    linux_arm64: sha256:a81018fc58e19928601cfcdf03a01e9ed09e4d7537ee39f4fce4e50e63d9e25e
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.3/conjur-cli_9.2.3_windows_386.zip
+    windows_386: sha256:fa8a04e67fd3035265e149ce9b029839f08b4bc0d4689ac53b5a13c8e5d77f64
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.3/conjur-cli_9.2.3_windows_amd64.zip
+    windows_amd64: sha256:9de255b3a1584179fb2b424a22fecc93656b11c0386044dfc2d1453ae75d1751
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.3/conjur-cli_9.2.3_windows_arm64.zip
+    windows_arm64: sha256:d99f0d1493338019937f8a6bc502698a9ddc39b00e0e0f35f8c6e41e32046431
+  '9.2.4':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.4/conjur-cli_9.2.4_darwin_amd64.tar.gz
+    darwin_amd64: sha256:25d24bcc46421f5929034843d97be19ea8c6f044ed739104538a34a5c72a2c01
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.4/conjur-cli_9.2.4_darwin_arm64.tar.gz
+    darwin_arm64: sha256:22c75b38f95823a8901cdc46e3605873857642d475993a5fc1b0526850a6001f
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.4/conjur-cli_9.2.4_linux_386.tar.gz
+    linux_386: sha256:b5cf93b2973566ee3496530e8d1c792ac8799f962be2792bb665d4bc19fbcadc
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.4/conjur-cli_9.2.4_linux_amd64.tar.gz
+    linux_amd64: sha256:0f21c2b95534be281e16c47b067e64739b098442d210b35fce657b97b46275ba
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.4/conjur-cli_9.2.4_linux_arm64.tar.gz
+    linux_arm64: sha256:b3c45ae7349b196e2a821a2d46697c47d1494970f19ea479dcf422f2b42760c8
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.4/conjur-cli_9.2.4_windows_386.zip
+    windows_386: sha256:fedb9c46cf71b63b58eed30bef4bcae13a8983871c5ecaa328b8164cc4e19766
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.4/conjur-cli_9.2.4_windows_amd64.zip
+    windows_amd64: sha256:8552bd6211151fbe63a390408251d679805826e7164d5bf41f6a277b54ebf663
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.2.4/conjur-cli_9.2.4_windows_arm64.zip
+    windows_arm64: sha256:f89e16493ba094ebf82bc928d1ad0cb602fbe99e462b0fd574f244e6174c10ef
+  '9.3.0':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.0/conjur-cli_9.3.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:0e7da3d50c352ed3ee421928f2cde1403a6d24194224093c858d3447794cf0c6
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.0/conjur-cli_9.3.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:21388cf15faadf3e2ef4f3013704bd9ed12b81ba22b29307400b7b93217971cf
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.0/conjur-cli_9.3.0_linux_386.tar.gz
+    linux_386: sha256:797f7690ae68091ad096d2571f4fa9f02e093e2bdeee0d473906f2955a4423db
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.0/conjur-cli_9.3.0_linux_amd64.tar.gz
+    linux_amd64: sha256:91544e5d3bf9d0846c1d44478f9f0f300d52632ce10faf6b86a9177e517b5e5c
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.0/conjur-cli_9.3.0_linux_arm64.tar.gz
+    linux_arm64: sha256:14cfa6393ffecd880f9e3bcce34432ef251f5e46933b9a32b625e582df89e1cc
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.0/conjur-cli_9.3.0_windows_386.zip
+    windows_386: sha256:e8679ab753b54318196e8f867d4654e8e154298786d7f13fb31afadfd8759359
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.0/conjur-cli_9.3.0_windows_amd64.zip
+    windows_amd64: sha256:7b626aabdc61b5a951b925697640fae333bb4f715d4c2a59fa9e7a4be7df401b
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.0/conjur-cli_9.3.0_windows_arm64.zip
+    windows_arm64: sha256:aed8667c4e9b23fc1b32b871eac14e810190d5d6c6420949dfec7008bd3e9214
+  '9.3.1':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.1/conjur-cli_9.3.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ca19137655d75cefb62b80b780261ea61a0b358e9bdcabd42bd84711b1e4af69
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.1/conjur-cli_9.3.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:336df8869b90fd5f400b3d99c8c1d932ce14ad17e57867fc20ae93d0bac63023
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.1/conjur-cli_9.3.1_linux_386.tar.gz
+    linux_386: sha256:82b184b64b8267e2750ad7bb63bc3d2a22f099ece3b52517bc310f1588844b6a
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.1/conjur-cli_9.3.1_linux_amd64.tar.gz
+    linux_amd64: sha256:0450e10ae0299f94093ccd3db64f6bce840861254335e6abe36f6dcc14babeef
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.1/conjur-cli_9.3.1_linux_arm64.tar.gz
+    linux_arm64: sha256:421c2d363ba178f09595ac05a42859d17296d929a52f131519e2084c62e263cb
+  '9.3.2':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.2/conjur-cli_9.3.2_darwin_amd64.tar.gz
+    darwin_amd64: sha256:e1a6e3ae68bc086cd5a6d5bc26d8af00542a112e9c22c0ac087830ec363f088d
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.2/conjur-cli_9.3.2_darwin_arm64.tar.gz
+    darwin_arm64: sha256:9a06ceea1ad1375858a4e460089603ccac9bcc7cbc8984969818fa117f2fbab7
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.2/conjur-cli_9.3.2_linux_386.tar.gz
+    linux_386: sha256:0d6630a9afc4a91886bfa6da2a3dfde8e2f2547846ffdec22da064cbce46bcc0
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.2/conjur-cli_9.3.2_linux_amd64.tar.gz
+    linux_amd64: sha256:c0ec01ab6c1d42ef3cb2d10710d90fea63390d4f61fbf4230611c4789878c8f6
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.3.2/conjur-cli_9.3.2_linux_arm64.tar.gz
+    linux_arm64: sha256:75c906e99040d151cd8174bb3e2c2dab6bf73590779a3767d679ed52ca2cb000
+  '9.4.0':
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.4.0/conjur-cli_9.4.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:5080a37db75081add050580998ec48c4af5334cdb995bec155d405bec1a608a4
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.4.0/conjur-cli_9.4.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:340aa2e1175602ca7a2cfe3c956ae22e2d21fb088db029d08190a2e4583e5f1b
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.4.0/conjur-cli_9.4.0_linux_386.tar.gz
+    linux_386: sha256:a1f3519dabec2573b4eef25ed71419708010ae6f728bf19b464d96765e7921ed
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.4.0/conjur-cli_9.4.0_linux_amd64.tar.gz
+    linux_amd64: sha256:dfade414015ce1f323147bc9c80bd752881e7ad043fd123561868dda57f520c5
+    # https://github.com/cyberark/conjur-cli-go/releases/download/v9.4.0/conjur-cli_9.4.0_linux_arm64.tar.gz
+    linux_arm64: sha256:cdc53498701978620c451ba9f66b6908cf70025f3ad46346a6b704d5fae9f313

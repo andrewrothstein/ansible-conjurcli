@@ -1,9 +1,10 @@
 ---
 # vars file for conjurcli
-conjurcli_os: '{{ ansible_system | lower }}'
-conjurcli_arch: '{{ conjurcli_arch_map[ansible_architecture] }}'
+conjurcli_os: '{{ ansible_facts["system"] | lower }}'
+conjurcli_arch: '{{ conjurcli_arch_map[ansible_facts["architecture"]] }}'
 conjurcli_platform: '{{ conjurcli_os }}_{{ conjurcli_arch }}'
-conjurcli_name: conjur-cli-go_{{ conjurcli_ver }}_{{ conjurcli_platform }}
+# the files were named conjur-cli-go_... until 8.1.2
+conjurcli_name: conjur-cli{{ "-go" if conjurcli_ver is version("8.1.3", "<") else "" }}_{{ conjurcli_ver }}_{{ conjurcli_platform }}
 conjurcli_archive: '{{ conjurcli_name }}.{{ conjurcli_archive_type | default("tar.gz") }}'
 conjurcli_tmp_archive: '{{ conjurcli_tmp_dir | default("/tmp") }}/{{ conjurcli_archive }}'
 conjurcli_url: '{{ conjurcli_mirror }}/v{{ conjurcli_ver }}/{{ conjurcli_archive }}'
