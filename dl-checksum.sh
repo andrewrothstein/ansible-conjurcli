@@ -14,7 +14,7 @@ dl()
     local arch=$4
     local archive_type=${5:-"tar.gz"}
     local platform="${os}_${arch}"
-    local file=conjur-cli-go_${ver}_${platform}.${archive_type}
+    local file=conjur-cli_${ver}_${platform}.${archive_type}
     local url=$MIRROR/v${ver}/$file
     printf "    # %s\n" $url
     printf "    %s: sha256:%s\n" $platform $(egrep -e "${file}\$" $lchecksum | awk '{print $1}')
@@ -42,4 +42,4 @@ dl_ver () {
     dl $lchecksum $ver windows arm64 zip
 }
 
-dl_ver ${1:-8.0.19}
+dl_ver ${1:-9.4.0}
